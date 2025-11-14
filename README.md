@@ -1,3 +1,8 @@
+Tuve problemas al subir desde mi laptop al repositorio, mi compañero Giovanni me presto su computadora para poder subirlo, por eso aparece como colaborador. 
+
+El easter egg esta presionando el titulo del juego.
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
